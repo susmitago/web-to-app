@@ -337,7 +337,7 @@ The official documentation site is published at **[shiaho777.github.io/web-to-ap
 | [`sample-bundles/`](sample-bundles/) | Sample dependencies downloaded on demand |
 | [`examples/`](examples/) | [Remote activation worker](examples/remote-activation-worker/) and protocol tests |
 | [`docs/`](docs/) | Documentation site in English and Chinese |
-| [`scripts/`](scripts/) | Build tools, local checks and device tests |
+| [`scripts/`](scripts/) | [Build tools, local checks and device tests](scripts/README.md) |
 | [`gradle/`](gradle/) | Gradle wrapper and repository settings |
 | [`fastlane/`](fastlane/) | Store listings and release notes by language |
 | [`metadata/`](metadata/) | [F-Droid build recipe](metadata/com.webtoapp.yml) |
